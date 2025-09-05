@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zaid's Dashboard</title>
+  <link rel="stylesheet" href="post.css">
+</head>
+<body>
+  <!-- Header -->
+  <div class="header">
+    <h1 class="brand-title">
+      <span>Z</span><span>a</span><span>i</span><span>d</span><span>'</span><span>s</span>
+      <span>M</span><span>a</span><span>r</span><span>t</span>
+    </h1>
+  </div>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <ul>
+      <li><a href="post.html">Post Ad</a></li>
+      <li><a href="myads.html">My Ads</a></li>
+      <li><a href="allads.html">All Ads</a></li>
+    </ul>
+  </div>
+
+   <button id="logoutBtn" class="logout">Logout</button>
+
+   <!--Main Heading-->
+
+    <header id="home" class="hero">
+    <div class="hero-text">
+      <h1 class="name">POST YOUR ADS</h1>
+
+      <p class="tagline">Posting Your Premium Ads!</p>
+    </div>
+    <div id="allAdsContainer" class="ads-container"></div>
+  </div>
+  <div id="allAdsContainer"></div>
+
+  <!-- Dashboard Content -->
+  <div class="dashboard-container">
+    
+    
+    <form id="adForm">
+      <label>Title</label>
+      <input type="text" id="adTitle" placeholder="Enter Ad Title" required>
+
+      <label>Description</label>
+      <textarea id="adDescription" placeholder="Enter Ad Description" required></textarea>
+
+      <label>Price</label>
+      <input type="number" id="adPrice" placeholder="Enter Price" required>
+
+      <label>Image</label>
+      <input type="file" id="adImage" accept="image/*" required>
+
+
+      <button type="submit" class="btn-primary">Post Ad</button>
+    </form>
+    <p id="message"></p>
+  </div>
+
+  <script src="post.js"></script>
+</body>
+</html>

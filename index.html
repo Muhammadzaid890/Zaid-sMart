@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zaid's Mart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <div class="header">
+    <h1 class="brand-title">
+      <span>Z</span><span>a</span><span>i</span><span>d</span><span>'</span><span>s</span>
+      <span>M</span><span>a</span><span>r</span><span>t</span>
+    </h1>
+  </div>
+
+  <div class="container">
+
+    <!-- Step 1: Location -->
+    <div id="locationStep">
+      <h2>Enable Location</h2>
+      <button id="allowLocation" class="btn-primary">Allow Location</button>
+      <button id="manualLocation" class="btn-secondary">Enter Manually</button>
+    </div>
+
+    <!-- Step 2: Auth Choice -->
+    <div id="authStep" class="hidden">
+      <h2>Welcome</h2>
+      <button id="loginBtn" class="btn-primary">Login</button>
+      <button id="signupBtn" class="btn-secondary">Create Account</button>
+    </div>
+
+    <!-- Step 3: Login Form -->
+    <div id="loginForm" class="hidden">
+      <h2>Login</h2>
+
+      <label>Email</label>
+      <input type="email" id="loginEmail" placeholder="@gmail.com">
+
+      <label>Password</label>
+      <input type="password" id="loginPassword" placeholder="Enter Password">
+
+      <button class="btn-primary" onclick="login()">Login</button>
+
+      <p>Don't have an account? <span id="toSignup" class="link">Sign up</span></p>
+    </div>
+
+    <!-- Step 4: Signup Form -->
+    <div id="signupForm" class="hidden">
+      <h2>Create Account</h2>
+
+      <label>Full Name</label>
+      <input type="text" id="signupName" placeholder="Full Name">
+
+      <label>Email</label>
+      <input type="email" id="signupEmail" placeholder="@gmail.com">
+
+      <label>Password</label>
+      <input type="password" id="signupPassword" placeholder="Enter Password">
+      
+
+      <button class="btn-secondary" onclick="createAccount()">Create Account</button>
+
+      <!-- Social signup dropdown -->
+      <div class="signup-dropdown">
+        <button class="btn-primary">Sign up with ▾</button>
+        <div class="signup-options">
+          <button class="btn-google">Google</button>
+          <button class="btn-facebook">Facebook</button>
+          <button class="btn-twitter">Twitter</button>
+        </div>
+      </div>
+
+      <p>Already have an account? <span id="toLogin" class="link">Login</span></p>
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

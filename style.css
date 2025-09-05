@@ -1,0 +1,158 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+h1 {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 48px;
+  font-weight: bold;
+}
+.container {
+  width: 350px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  margin: auto; /* Yeh center me karega */
+}
+
+.container {
+  width: 350px;
+  background: antiquewhite;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+button, a {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+
+}
+
+.btn-primary { background: #fff; color: #333; }
+.btn-secondary { background: #fff; color: #333; }
+.btn-google { background: #db4437; color: white; }
+.btn-facebook { background: #4267B2; color: white; }
+.btn-twitter { background: #1DA1F2; color: white; }
+
+
+.btn-primary:hover { background: #0f172a; color: white; }
+.btn-secondary:hover { background: #0f172a; color: white; }
+
+input {
+  width: 95%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.hidden { display: none; }
+
+.link {
+  color: #0f172a;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* Container */
+.signup-dropdown {
+  position: relative;
+  display: block;
+  margin-top: 15px;
+  text-align: center;
+}
+
+/* By default hidden */
+.signup-options {
+  display: none;
+  flex-direction: column;
+  margin-top: 10px;
+}
+
+/* Show when hover on parent */
+.signup-dropdown:hover .signup-options {
+  display: flex;
+}
+
+/* Buttons styling */
+.signup-options button {
+  margin: 5px auto;
+  width: 200px;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-google {
+  background: #db4437;
+  color: white;
+}
+
+.btn-facebook {
+  background: #4267B2;
+  color: white;
+}
+
+.btn-twitter {
+  background: #1DA1F2;
+  color: white;
+}
+
+/* dashboard */
+
+/* ZAID'S MART multi-color animated heading */
+
+.brand-title {
+  font-size: 3rem;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 40px;
+  font-family: "Trebuchet MS", "Comic Sans MS", cursive; /* font style change */
+  letter-spacing: 2px;
+}
+
+.brand-title span {
+  display: inline-block;
+  opacity: 0;
+  animation: fadeIn 1s forwards;
+}
+
+.brand-title span:nth-child(1) { color: #e74c3c; animation-delay: 0.2s; } /* Z */
+.brand-title span:nth-child(2) { color: #3498db; animation-delay: 0.4s; } /* a */
+.brand-title span:nth-child(3) { color: #f1c40f; animation-delay: 0.6s; } /* i */
+.brand-title span:nth-child(4) { color: #2ecc71; animation-delay: 0.8s; } /* d */
+.brand-title span:nth-child(5) { color: #9b59b6; animation-delay: 1s; }   /* ' */
+.brand-title span:nth-child(6) { color: #e67e22; animation-delay: 1.2s; } /* s */
+.brand-title span:nth-child(7) { color: #1abc9c; animation-delay: 1.4s; } /* M */
+.brand-title span:nth-child(8) { color: #d35400; animation-delay: 1.6s; } /* a */
+.brand-title span:nth-child(9) { color: #8e44ad; animation-delay: 1.8s; } /* r */
+.brand-title span:nth-child(10){ color: #c0392b; animation-delay: 2s; }   /* t */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
